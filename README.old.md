@@ -47,6 +47,8 @@
   <img align="center" alt="Michel-Apache" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg">
 </div>
 
+
+
 <div style="display: inline_block"><br>
   <img align="center" alt="Michel-BASH" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
   <img align="center" alt="Michel-SSH" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original-wordmark.svg">
@@ -105,3 +107,16 @@
 
  
 </div>
+---
+
+### 📚 Aulas, Materiais e Projetos
+
+| Disciplina / Material | Acesso | Disciplina / Material | Acesso |
+| :--- | :---: | :--- | :---: |
+| **Algoritmos e Programação** | [![Aulas Algoritmos](https://shields.io)](COLE_SEU_LINK_AQUI) | **Programação para Crianças** | [![Prog. Infantil](https://shields.io)](COLE_SEU_LINK_AQUI) |
+| **Programação Orientada a Objetos** | [![Aulas POO](https://shields.io)](COLE_SEU_LINK_AQUI) | **Microcontroladores** | [![Microcontroladores](https://shields.io)](COLE_SEU_LINK_AQUI) |
+| **Arquitetura de Hardware** | [![Arquitetura](https://shields.io)](COLE_SEU_LINK_AQUI) | **Template HTML e CSS** | [![Template HTML e CSS](https://shields.io)](COLE_SEU_LINK_AQUI) |
+| **Livro: Software Livre** | [![Software Livre](https://shields.io)](COLE_SEU_LINK_AQUI) | **MikroTik: Tutoriais** | [![MikroTik Tutoriais](https://shields.io)](COLE_SEU_LINK_AQUI) |
+| **Link LAB** | [![Link LAB](https://shields.io)](https://michelzero.github.io/mikrotik/links-lab/index.html) | | |
+
+---
