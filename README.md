@@ -47,8 +47,6 @@
   <img align="center" alt="Michel-Apache" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg">
 </div>
 
-
-
 <div style="display: inline_block"><br>
   <img align="center" alt="Michel-BASH" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
   <img align="center" alt="Michel-SSH" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original-wordmark.svg">
@@ -62,44 +60,19 @@
 
 <div> 
 <p>
-<p>YouTube pessoal (posto de tudo)
-  <a href="https://www.youtube.com/micheltrilha" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a></p>
-<p>YouTube Institucional (aulas não listadas)
-  <a href="https://www.youtube.com/channel/UCp07IJzj_MawhnCPU3qmIiA" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
 
-  <p>Página de Algoritmos e Programação
-    <a href="https://michelzero.github.io/Progressao-Algoritmos/" target="_blank"><img src="https://img.shields.io/badge/Aulas%20Algoritmos-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p>
-  
-  <p>Página de Programação Orientada a Objetos
-    <a href="https://michelzero.github.io/Progressao-POO/" target="_blank"><img src="https://img.shields.io/badge/Aulas%20POO-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p> 
-  
-  <p>Página de Arquitetura de Hardware
-    <a href="https://michelzero.github.io/arquitetura-de-hardware/" target="_blank"><img src="https://img.shields.io/badge/Aulas%20Arquitetura-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p>
 
-  <p>Página de Programação para Crianças
-    <a href="https://michelzero.github.io/aulas-prog-infantil-A/index.html" target="_blank"><img src="https://img.shields.io/badge/Aulas%20Prog.%20Infantil-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p>
+### 📚 Aulas, Materiais e Projetos
 
-  <p>Página sobre Microcontroladores
-    <a href="https://michelzero.github.io/microcontroladores/" target="_blank"><img src="https://img.shields.io/badge/Aulas%20Microcontroladores-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p>
+| Disciplina / Material | Acesso | Disciplina / Material | Acesso |
+| :--- | :---: | :--- | :---: |
+| **Algoritmos e Programação** | [![Aulas Algoritmos](https://img.shields.io/badge/Aulas%20Algoritmos-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/Progressao-Algoritmos/) | **Programação para Crianças** | [![Prog. Infantil](https://img.shields.io/badge/Prog.%20Infantil-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/aulas-prog-infantil-A/index.html) |
+| **Programação Orientada a Objetos** | [![Aulas POO](https://img.shields.io/badge/Aulas%20POO-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/Progressao-POO/) | **Microcontroladores** | [![Microcontroladores](https://img.shields.io/badge/Aulas%20Microcontroladores-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/microcontroladores/) |
+| **Arquitetura de Hardware** | [![Arquitetura](https://img.shields.io/badge/Aulas%20Arquitetura-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/arquitetura-de-hardware/) | **Template HTML e CSS** | [![Template HTML e CSS](https://img.shields.io/badge/Template%20HTML%20e%20CSS-2d72d9?style=for-the-badge&logo=github&logoColor=white)](https://michelzero.github.io/template-html-css/) |
+| **Livro: Software Livre** | [![Software Livre](https://img.shields.io/badge/Software%20Livre-2d72d9?style=for-the-badge&logo=book&logoColor=white)](https://fpabramo.org.br/editora/livro/software-livre-a-luta-pela-liberdade-do-conhecimento/) | **MikroTik: Tutoriais** | [![MikroTik Tutoriais](https://img.shields.io/badge/MikroTik%20Tutoriais-2d72d9?style=for-the-badge&logo=MikroTik&logoColor=white)](https://michelzero.github.io/mikrotik/) |
+| **Link LAB** | [![Botão azul Link LAB para acessar os links dos laboratórios de MikroTik](https://img.shields.io/badge/Link%20LAB-2d72d9?style=for-the-badge&logo=2k&logoColor=white)](https://michelzero.github.io/mikrotik/links-lab/index.html) | | |
 
-  <p>Template HTML e CSS
-    <a href="https://michelzero.github.io/template-html-css/" target="_blank"><img src="https://img.shields.io/badge/Template%20HTML%20e%20CSS-2d72d9?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
-  </p>
-
-  <p>Livro: Software Livre - A luta pela liberdade do conhecimento
-    <a href="https://fpabramo.org.br/editora/livro/software-livre-a-luta-pela-liberdade-do-conhecimento/" target="_blank"><img src="https://img.shields.io/badge/Software%20Livre-2d72d9?style=for-the-badge&logo=book&logoColor=white" target="_blank"></a>
-  </p>
-
-  <p>MikroTik: Troubleshooting & Tutoriais
-    <a href="https://michelzero.github.io/mikrotik/" target="_blank"><img src="https://img.shields.io/badge/MikroTik%20Tutoriais-2d72d9?style=for-the-badge&logo=MikroTik&logoColor=white" target="_blank"></a>
-
-  <p> Link LAB
-    <a href="https://michelzero.github.io/mikrotik/links-lab/index.html" target="_blank"><img src="https://img.shields.io/badge/Link%20LAB-2d72d9?style=for-the-badge&logo=2k&logoColor=white" target="_blank"></a>
+---
   </p>
  
  
@@ -107,16 +80,4 @@
 
  
 </div>
----
 
-### 📚 Aulas, Materiais e Projetos
-
-| Disciplina / Material | Acesso | Disciplina / Material | Acesso |
-| :--- | :---: | :--- | :---: |
-| **Algoritmos e Programação** | [![Aulas Algoritmos](https://shields.io)](COLE_SEU_LINK_AQUI) | **Programação para Crianças** | [![Prog. Infantil](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Programação Orientada a Objetos** | [![Aulas POO](https://shields.io)](COLE_SEU_LINK_AQUI) | **Microcontroladores** | [![Microcontroladores](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Arquitetura de Hardware** | [![Arquitetura](https://shields.io)](COLE_SEU_LINK_AQUI) | **Template HTML e CSS** | [![Template HTML e CSS](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Livro: Software Livre** | [![Software Livre](https://shields.io)](COLE_SEU_LINK_AQUI) | **MikroTik: Tutoriais** | [![MikroTik Tutoriais](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Link LAB** | [![Link LAB](https://shields.io)](https://michelzero.github.io/mikrotik/links-lab/index.html) | | |
-
----

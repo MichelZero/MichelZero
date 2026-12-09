@@ -17,8 +17,8 @@
 | **Algoritmos e Programação** | [![Aulas Algoritmos](https://shields.io)](COLE_SEU_LINK_AQUI) | **Programação para Crianças** | [![Prog. Infantil](https://shields.io)](COLE_SEU_LINK_AQUI) |
 | **Programação Orientada a Objetos** | [![Aulas POO](https://shields.io)](COLE_SEU_LINK_AQUI) | **Microcontroladores** | [![Microcontroladores](https://shields.io)](COLE_SEU_LINK_AQUI) |
 | **Arquitetura de Hardware** | [![Arquitetura](https://shields.io)](COLE_SEU_LINK_AQUI) | **Template HTML e CSS** | [![Template HTML e CSS](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Livro: Software Livre** | [![Software Livre](https://shields.io)](COLE_SEU_LINK_AQUI) | **MikroTik: Tutoriais** | [![MikroTik Tutoriais](https://shields.io)](COLE_SEU_LINK_AQUI) |
-| **Link LAB** | [![Link LAB](https://shields.io)](COLE_SEU_LINK_AQUI) | | |
+| **Livro: Software Livre** | [![Software Livre](https://shields.io)](COLE_SEU_LINK_AQUI) | **MikroTik: Tutoriais** | [![MikroTik Tutoriais](https://michelzero.github.io/mikrotik/" target="_blank"><img src="https://img.shields.io/badge/MikroTik%20Tutoriais-2d72d9?style=for-the-badge&logo=MikroTik&logoColor=white>) |
+| **Link LAB** | [![Botão azul Link LAB para acessar os links dos laboratórios de MikroTik](https://img.shields.io/badge/Link%20LAB-2d72d9?style=for-the-badge&logo=2k&logoColor=white)](https://michelzero.github.io/mikrotik/links-lab/index.html) | | |
 
 ---
 
